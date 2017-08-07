@@ -5,7 +5,7 @@
 In the your project, clone the module:
 
 ```bash
-mkdir app/code/Uneti
+mkdir app/code/Unet
 cd app/code/Unet/
 git clone git@github.com:unetstudio/magento-2-social-share.git SocialShare
 ```
@@ -13,7 +13,7 @@ git clone git@github.com:unetstudio/magento-2-social-share.git SocialShare
 Install dependency packages:
 
 ```bash
-cd app/code/Uneti/SocialShare
+cd app/code/Unet/SocialShare
 composer install
 npm install
 ```
