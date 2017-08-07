@@ -13,6 +13,7 @@ git clone git@github.com:unetstudio/magento-2-social-share.git SocialShare
 Install dependency packages:
 
 ```bash
+cd app/code/Uneti/SocialShare
 composer install
 npm install
 ```
